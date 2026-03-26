@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <header style="padding: 60px 0; background-color: #fff; text-align: center;">HEADER</header>
+    <div class="custom-container">
+
+            <section class="custom-section first-screen">
+                <div id="hero-content" class="hero-content">
+                    <div class="breadcrumbs">
+                      <a href="#!">Главная</a>
+                      <svg aria-hidden="true" focusable="false" width="6" height="12">
+                        <use href="#icon-arrow" />
+                      </svg>
+                      <a href="#!">Виртуальная приемная</a>
+                    </div>
+                    <h1 class="custom-h1">Обращение к генеральному<br> директору Mobiuz</h1>
+                </div>
+            </section>
+
+            <section class="custom-section">
+              <h2 class="custom-h2">Какая у вас проблема?</h2>
+
+              <div class="block-content">
+                <h3 class="custom-h3">Виртуальная приемная</h3>
+                <p>Подходит для сложных вопросов, жалоб и ситуаций, которые не удалось решить через колл-центр.</p>
+                <div class="list-problems">
+                  <div class="list-problems__col1">
+                    <ul>
+                      <li>Жалобы на обслуживание</li>
+                      <li>Повторные обращения</li>
+                      <li>Системные проблемы и предложения</li>
+                      <li>Установка и демонтаж базовой станции</li>
+                    </ul>
+                  </div>
+                  <div class="list-problems__col2">
+                    <ul>
+                      <li>Трудоустройство</li>
+                      <li>Качество связи и интернета</li>
+                      <li>Дилерское сотрудничество</li>
+                      <li>Общие вопросы</li>
+                    </ul>
+                  </div>
+                </div>
+                <button type="button" id="openModal" class="custom-btn">Подать обращение</button>
+              </div>
+
+              <div class="block-content">
+                <h3 class="custom-h3">Колл-центр</h3>
+                <p>Для быстрых вопросов по тарифам, услугам и балансу.</p>
+                <div class="list-problems">
+                  <div class="list-problems__col1">
+                    <ul>
+                      <li>Списания и баланс</li>
+                      <li>Тарифные планы</li>
+                      <li>Подключение услуг</li>
+                    </ul>
+                  </div>
+                </div>
+                <a href="tel:0890" class="custom-btn">Позвонить в колл-центр</a>
+              </div>
+
+            </section>
+
+            <section class="custom-section">
+                <h2 class="custom-h2">Часто задаваемые вопросы</h2>
+                <div class="faq-row">
+                  <div class="faq-item">
+                      <button type="button" class="faq-question" id="q1" aria-expanded="false" aria-controls="a1">
+                        Что делать, если у меня плохо работает интернет и связь?
+                        <svg class="arrow" aria-hidden="true" focusable="false" width="24" height="24">
+                          <use href="#icon-arrow-faq" />
+                        </svg>
+                      </button>
+                      <div class="faq-answer" id="a1" role="region" aria-labelledby="q1" hidden>
+                        <p>Мы делаем всё, чтобы Вы оставались на связи 24/7 в любой точке республики. Качество услуг — наш главный приоритет, поэтому мы не просто поддерживаем сеть, а постоянно её развиваем: строим новые базовые станции, расширяем зону покрытия и обновляем оборудование.</p>
+                        <p>Наша связь соответствует государственным стандартам Узбекистана. Мы обеспечиваем бесперебойный доступ к услугам ежедневно. Если же мы проводим технические работы, то только для того, чтобы сделать сеть ещё быстрее и надежнее.</p>
+                        <p>Если у Вас возникли сложности со связью, мы всегда готовы помочь. Оставьте заявку по номерам Контактного центра 0890 / +99897 1300909 или через Виртуальную приемную Генерального директора. Наши специалисты свяжутся с Вами и, при необходимости, осуществят выезд на место для детальной проверки качества сигнала.</p>
+                        <p>Наша цель — обеспечить вам качественный интернет и стабильный сигнал круглосуточно.</p>
+                      </div>
+                  </div>
+                  <div class="faq-item">
+                      <button type="button" class="faq-question" id="q2" aria-expanded="false" aria-controls="a2">
+                        Как подключаются и управляются платные услуги?
+                        <svg class="arrow" aria-hidden="true" focusable="false" width="24" height="24">
+                          <use href="#icon-arrow-faq" />
+                        </svg>
+                      </button>
+                      <div class="faq-answer" id="a2" role="region" aria-labelledby="q2" hidden>
+                        <p><b>Подключение происходит несколькими способами:</b></p>
+                        <ul>
+                          <li>По Вашей инициативе через USSD-команды, SMS-запросы или в мобильном приложении оператора;</li>
+                          <li>Через партнерские сервисы и веб-подписки на интерактивные каналы при переходе по ссылкам в интернете путем ввода Вашего номера телефона и подтверждающего кода.</li>
+                        </ul>
+                        <p>Мобильным операторам в Узбекистане запрещено подключать любые платные услуги без Вашего явного и подтвержденного согласия. Для отключения подключенных на Вашем номере контент услуг, наберите на телефоне код *190#.</p>
+                        <p>Вы также можете обратиться по номерам Контактного центра 0890 / +99897 1300909  или в Виртуальную приемную Генерального директора. Специалист предоставит информацию о подключенных услугах и отключит их по Вашему требованию.</p>
+                      </div>
+                  </div>
+                  <div class="faq-item">
+                      <button type="button" class="faq-question" id="q3" aria-expanded="false" aria-controls="a3">
+                        Как сменить или обновить тарифный план?
+                        <svg class="arrow" aria-hidden="true" focusable="false" width="24" height="24">
+                          <use href="#icon-arrow-faq" />
+                        </svg>
+                      </button>
+                      <div class="faq-answer" id="a3" role="region" aria-labelledby="q3" hidden>
+                        <p><b>Сменить тариф можно быстро и самостоятельно:</b></p>
+                        <ul>
+                          <li>В мобильном приложении Mobiuz (самый удобный способ);</li>
+                          <li>Путем набора USSD-кода для выбранного тарифного плана; </li>
+                          <li>Через USSD-меню: наберите *111# и следуйте подсказкам.</li>
+                        </ul>
+                        <p><b>Важные детали:</b></p>
+                        <p>Переход на другой тарифный план бесплатный, но на балансе должна быть сумма, достаточная для списания абонентской платы по новому ТП. (будет актуально после применения новых Правил в конце апреля).</p>
+                        <p>При смене тарифа неиспользованные мегабайты и минуты предыдущего тарифного плана аннулируются. Если вы хотите просто обновить свой текущий тариф, не дожидаясь даты списания, воспользуйтесь услугой «Restart»: *1#.</p>
+                        <p><b>Специальные условия:</b></p>
+                        <p>Для подключения льготных или специальных тарифных планов необходимо личное присутствие владельца номера с документом, удостоверяющим личность, и при необходимости подтверждающими документами (пожалуйста, перед визитом в офис ознакомьтесь с условиями на сайте Компании) </p>
+                      </div>
+                  </div>
+                  <div class="faq-item">
+                      <button type="button" class="faq-question" id="q4" aria-expanded="false" aria-controls="a4">
+                        Как формируются цены на тарифы и услуги Mobiuz?
+                        <svg class="arrow" aria-hidden="true" focusable="false" width="24" height="24">
+                          <use href="#icon-arrow-faq" />
+                        </svg>
+                      </button>
+                      <div class="faq-answer" id="a4" role="region" aria-labelledby="q4" hidden>
+                        <p>Компания ООО «UMS» устанавливает стоимость услуг самостоятельно, что закреплено в пункте 7.1 Соглашения об оказании услуг. Это дает Компании право определять условия тарифов, стоимость пакетов и порядок расчетов. При формировании цен мы руководствуемся Положением о формировании и регулировании тарифов (№ 3354 от 18 марта 2022 г.), согласно которому тарифы должны покрывать затраты на предоставление связи и обеспечивать прибыль для развития рынка, расширения списка услуг и повышения их качества.</p>
+                        <p>Проще говоря, текущая стоимость позволяет нам инвестировать в новые технологии и поддерживать высокий уровень сервиса. Все услуги Mobiuz предоставляются на основании публичного договора, и мы всегда готовы предложить Вам оптимальные варианты обслуживания в общем порядке в соответствии с установленной процедурой</p>
+                      </div>
+                  </div>
+                  <div class="faq-item">
+                      <button type="button" class="faq-question" id="q5" aria-expanded="false" aria-controls="a5">
+                        Как переоформить номер на другого человека?
+                        <svg class="arrow" aria-hidden="true" focusable="false" width="24" height="24">
+                          <use href="#icon-arrow-faq" />
+                        </svg>
+                      </button>
+                      <div class="faq-answer" id="a5" role="region" aria-labelledby="q5" hidden>
+                        <p>Для передачи прав на использование номера воспользуйтесь услугой «Переоформление номера».</p>
+                        <p><b>Что для этого нужно:</b></p>
+                        <ul>
+                          <li>Личное присутствие: Текущий и будущий владельцы должны вместе подойти в любой собственный офис Mobiuz.</li>
+                          <li>Документы: Оба участника должны иметь при себе оригиналы паспортов или ID-карт.</li>
+                          <li>Баланс: Стоимость услуги составляет 25 000 сумов. Эта сумма будет списана с баланса номера уже после завершения процедуры (со счета нового владельца).</li>
+                        </ul>
+                        <p><b>Важно знать:</b></p>
+                        <p>Переоформление осуществляется в общем порядке согласно публичному договору и действующим тарифам компании. Перед визитом в офис убедитесь, что на номере нет задолженности. Полные условия процедуры и адреса офисов всегда доступны на нашем сайте mobi.uz.</p>
+                      </div>
+                  </div>
+                </div>
+            </section>
+    </div>
+          <footer style="padding: 60px 0; background-color: #fff; text-align: center; margin-top: 60px;">FOOTER</footer>
+
+    <dialog id="modal" class="modal">
+      <form method="dialog" class="modal-body">
+        
+        <div class="modal-header">
+          <h2>Подать заявление</h2>
+          <button type="submit" formnovalidate value="cancel" class="close-btn">×</button>
+        </div>
+
+        <label>
+          <p>Имя и фамилия <span>*</span></p>
+          <input type="text" placeholder="Иван Иванов" required pattern="[A-Za-zА-Яа-яЁё\s]+">
+        </label>
+
+        <label>
+          <p>Контактный телефон <span>*</span></p>
+          <input type="tel" placeholder="+998" required pattern="[0-9]+">
+        </label>
+
+        <label>
+          <p>Категория обращения <span>*</span></p>
+          <select required>
+            <option value="">Выберите категорию</option>
+            <option>Качество связи</option>
+            <option>Взаиморасчеты</option>
+            <option>Процедуры в офисах</option>
+            <option>Жалоба</option>
+            <option>Предложение</option>
+            <option>Трудоустройство</option>
+            <option>Спонсорство и благотворительность</option>
+            <option>Дилерское сотрудничество</option>
+            <option>Установка/демонтаж БС</option>
+            <option>Общие вопросы</option>
+            <option>Противодействие коррупции</option>
+          </select>
+        </label>
+
+        <label>
+          <p>Текст обращения <span>*</span></p>
+          <textarea placeholder="Опишите проблему" required></textarea>
+        </label>
+
+        <label>
+          Электронная почта
+          <input type="email" placeholder="example@gmail.com">
+        </label>
+
+        <label class="file-input">
+          Прикрепить файл
+          <input type="file">
+        </label>
+
+        <button class="submit-btn">Отправить заявление</button>
+
+        <p class="policy">
+          Нажимая кнопку "Отправить заявление", вы принимаете условия 
+          <a href="#">правил подачи электронных обращений</a>
+        </p>
+
+      </form>
+    </dialog>
+
+    <script src="./js/script.js"></script>
+
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+      <!-- Иконка стрелочки для хлебных крошек-->
+      <symbol id="icon-arrow" viewBox="0 0 5 9">
+        <g clip-path="url(#clip0_313_5)">
+          <path d="M-0.0320896 0.747688L0.675244 0.0138428L4.52791 4.0133C4.59001 4.07739 4.6393 4.1536 4.67293 4.23754C4.70656 4.32148 4.72388 4.4115 4.72388 4.50242C4.72388 4.59334 4.70656 4.68336 4.67293 4.7673C4.6393 4.85124 4.59001 4.92745 4.52791 4.99153L0.675244 8.99307L-0.031423 8.25923L3.58458 4.50346L-0.0320896 0.747688Z" fill="black"/>
+        </g>
+        <defs>
+          <clipPath id="clip0_313_5">
+            <rect width="5" height="9" fill="white"/>
+          </clipPath>
+        </defs>
+      </symbol>
+      <!-- Иконка стрелочки для FAQ -->
+      <symbol id="icon-arrow-faq" viewBox="0 0 24 24">
+          <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </symbol>
+    </svg>
+</body>
+</html>
